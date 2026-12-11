@@ -1,0 +1,112 @@
+/* Mode pro de la suite Y&S (11/12/2026, Yoann) : l'appli habillée comme les autres applis de la suite, façon
+   Microsoft 365 (Fluent 2). Règle commune : E:\claude\commun\suite\SUITE-PRO.md ; couleurs : suite.css (copie).
+   Rien ne change tant que <html data-gabarit="pro"> n'est pas posé (suite.js) : le mode perso, jaune et bleu,
+   reste celui de tous les jours. Bascule : appui long sur « Version » (bas du Bilan au téléphone, bas du menu au PC).
+   Remplace le gabarit « fluent » du 10/12 (gabarit-fluent.css + gabarit.js), propre au Chantier. */
+
+/* Étape 1/2 : les variables du Chantier prennent les couleurs de la suite (clair et sombre suivent tout seuls). */
+html[data-gabarit="pro"] {
+  --fond: var(--suite-fond);
+  --surface: var(--suite-surface);
+  --surface-douce: var(--suite-surface-2);
+  --encre: var(--suite-texte);
+  --doux: var(--suite-texte-doux);
+  --trait: var(--suite-trait);
+  --grille: transparent;
+  --plan: var(--suite-surface-2);
+  --plan-fonce: var(--suite-surface-3);
+  --sur-plan: var(--suite-texte);
+  --jaune: var(--suite-marque);          /* la couleur d'action devient le bleu de la suite */
+  --jaune-fonce: var(--suite-marque-survol);
+  --sur-jaune: var(--suite-sur-marque);
+  --lien: var(--suite-marque);
+  --lien-doux: var(--suite-marque-doux);
+  --ok: var(--suite-succes);
+  --ok-doux: var(--suite-succes-doux);
+  --att: var(--suite-alerte);
+  --att-doux: var(--suite-alerte-doux);
+  --mal: var(--suite-danger);
+  --mal-doux: var(--suite-danger-doux);
+  --c-devis: var(--suite-marque);
+  --titre: var(--suite-police-titre);
+  --texte: var(--suite-police-texte);    /* ici --texte est la police du Chantier, pas une couleur */
+  --rayon: var(--suite-r-moyen);
+  --ombre: var(--suite-ombre);
+}
+
+/* Étape 2/2 : les formes propres au Chantier. */
+
+/* Fond uni : ni papier quadrillé, ni plan en filigrane, ni bandes de balisage. */
+html[data-gabarit="pro"] body { background-image: none; }
+html[data-gabarit="pro"] body::after,
+html[data-gabarit="pro"] .balisage,
+html[data-gabarit="pro"] dialog::before { display: none; }
+
+/* La barre de suite (48 px) est en haut : le menu et l'en-tête épinglé se rangent dessous. */
+html[data-gabarit="pro"] #app { min-height: calc(100vh - var(--suite-hauteur-barre)); }
+html[data-gabarit="pro"] .barre { top: var(--suite-hauteur-barre); height: calc(100vh - var(--suite-hauteur-barre)); }
+html[data-gabarit="pro"] .tete { top: var(--suite-hauteur-barre); }
+
+/* Titres : sobres, sans majuscules ni repère jaune. */
+html[data-gabarit="pro"] h1 { font-weight: 600; letter-spacing: 0; }
+html[data-gabarit="pro"] h2 { text-transform: none; letter-spacing: 0; font-size: 1rem; color: var(--encre); }
+html[data-gabarit="pro"] h2::before { display: none; }
+
+/* Menu (PC) : panneau gris clair, élément choisi marqué d'un trait bleu à gauche. */
+html[data-gabarit="pro"] .barre { background-image: none; border-right: 1px solid var(--trait); }
+html[data-gabarit="pro"] .marque { padding-top: 18px; }
+html[data-gabarit="pro"] .marque small,
+html[data-gabarit="pro"] .compte small { color: var(--doux); }
+html[data-gabarit="pro"] .marque strong { font-weight: 600; letter-spacing: 0; font-size: 1.15rem; }
+html[data-gabarit="pro"] .barre nav a { color: var(--doux); border-radius: var(--suite-r-petit); position: relative; }
+html[data-gabarit="pro"] .barre nav a:hover { background: rgb(0 0 0 / .05); color: var(--encre); }
+html[data-gabarit="pro"] .barre nav a.actif { background: var(--surface); color: var(--encre); font-weight: 600; box-shadow: var(--ombre); }
+html[data-gabarit="pro"] .barre nav a.actif svg { color: var(--jaune); }
+html[data-gabarit="pro"] .barre nav a.actif::before { content: ""; position: absolute; left: 0; top: 10px; bottom: 10px; width: 3px; border-radius: 2px; background: var(--jaune); }
+html[data-gabarit="pro"] .compte .lien { color: var(--lien); }
+html[data-gabarit="pro"] .choix-auteur select { background: var(--surface); color: var(--encre); border-color: var(--trait); }
+
+/* Cartes : coins de 8 px, ombre légère au lieu des bordures marquées. */
+html[data-gabarit="pro"] :is(.chiffre, .budget-carte, .liste, .tache-carte, .ecarts, .pret, .metre, .surfaces-bloc, .notes, .p-choix li, .bilan) {
+  border-color: transparent;
+  box-shadow: var(--ombre);
+}
+html[data-gabarit="pro"] .notes { border-left: 3px solid var(--jaune); }
+html[data-gabarit="pro"] .tete { background: color-mix(in srgb, var(--fond) 92%, transparent); }
+
+/* Boutons : coins de 4 px, bouton principal plein bleu, sans relief. */
+html[data-gabarit="pro"] .btn { border-radius: var(--suite-r-petit); border-color: var(--suite-trait-fort); font-weight: 600; }
+html[data-gabarit="pro"] .btn.principal,
+html[data-gabarit="pro"] .entete > .btn:not(.petit) { box-shadow: none; }
+html[data-gabarit="pro"] .puce,
+html[data-gabarit="pro"] .etat { border-radius: var(--suite-r-petit); }
+
+/* Champs : soulignés en bas, le soulignement passe en bleu à la saisie (comme Office). */
+html[data-gabarit="pro"] :is(input, select, textarea) { border-radius: var(--suite-r-petit); border-color: var(--suite-trait-fort); border-bottom-color: var(--suite-texte-doux); }
+html[data-gabarit="pro"] :is(input, select, textarea):focus { outline: none; border-color: var(--suite-trait-fort); border-bottom: 2px solid var(--jaune); }
+html[data-gabarit="pro"] :focus-visible { outline-color: var(--encre); }
+
+/* Tableaux : en-tête gris clair en texte normal, total séparé par un simple trait. */
+html[data-gabarit="pro"] .bilan thead th { background: var(--surface-douce); color: var(--doux); text-transform: none; letter-spacing: 0; font-family: var(--texte); }
+html[data-gabarit="pro"] .bilan tfoot td,
+html[data-gabarit="pro"] .bilan tfoot tr { border-top-color: var(--trait); }
+
+/* Fenêtres : coins de 8 px, ombre profonde, voile plus léger. */
+html[data-gabarit="pro"] dialog { border-radius: var(--suite-r-grand); box-shadow: 0 0 8px rgb(0 0 0 / .12), 0 32px 64px rgb(0 0 0 / .14); }
+html[data-gabarit="pro"] dialog::backdrop { background: rgb(0 0 0 / .4); }
+html[data-gabarit="pro"] .toast { border-radius: var(--suite-r-petit); }
+
+/* Ligne « Version » : discrète, sert à basculer (appui long). Le numéro vient de sw.js (version.js). */
+.version-appli::after { content: var(--version-appli, "Version"); }
+.version-appli { user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+
+/* Téléphone : barre d'onglets blanche en bas, onglet choisi en bleu (comme Outlook ou Teams). */
+@media (max-width: 760px) {
+  html[data-gabarit="pro"] #app::before { display: none; }   /* la barre de suite couvre déjà la barre d'état */
+  html[data-gabarit="pro"] .barre { top: auto; height: auto; background: var(--surface); border-right: 0; border-top: 1px solid var(--trait); }
+  html[data-gabarit="pro"] .barre nav a { border-radius: 0; }
+  html[data-gabarit="pro"] .barre nav a:hover { background: none; }
+  html[data-gabarit="pro"] .barre nav a.actif { background: none; color: var(--jaune); box-shadow: none; }
+  html[data-gabarit="pro"] .barre nav a.actif::before { display: none; }
+  html[data-gabarit="pro"] .tete { top: calc(var(--suite-hauteur-barre) + env(safe-area-inset-top)); }
+}
