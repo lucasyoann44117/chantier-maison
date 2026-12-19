@@ -1,0 +1,229 @@
+/* FICHIER GÉNÉRÉ par E:\claude\commun\suite\generer.js le 12/12/2026 : ne pas le modifier ici, changer jetons.json.
+*/
+/* Suite Y&S, Édition Entreprise. Rien ne change tant que <html data-gabarit="pro"> n'est pas posé (suite.js) :
+   en mode perso, l'appli garde exactement son style. Chaque appli fait correspondre SES variables à celles-ci dans son
+   propre fichier (voir SUITE-PRO.md). Principe de la charte : le bleu habille le cadre, les données se lisent sur fond clair. */
+html[data-gabarit="pro"] {
+  --suite-marque: #1F6FE0;
+  --suite-marque-survol: #1A62C8;
+  --suite-marque-presse: #1550A8;
+  --suite-marque-doux: #EEF4FD;
+  --suite-sur-marque: #FFFFFF;
+  --suite-fond: #F4F7FB;
+  --suite-surface: #FFFFFF;
+  --suite-surface-2: #EEF4FD;
+  --suite-surface-3: #DCE3EE;
+  --suite-texte: #14213D;
+  --suite-texte-doux: #4B5A75;
+  --suite-texte-tres-doux: #7A879E;
+  --suite-trait: #DCE3EE;
+  --suite-trait-fort: #C3CEDF;
+  --suite-succes: #0F7B45;
+  --suite-succes-doux: #E6F4EC;
+  --suite-alerte: #A85A00;
+  --suite-alerte-doux: #FDF4E6;
+  --suite-danger: #C22B3A;
+  --suite-danger-doux: #FBE7E9;
+  --suite-barre-suite: #0E3470;
+  --suite-sur-barre-suite: #FFFFFF;
+  --suite-sur-barre-doux: #CFE1FB;
+  --suite-cadre-haut: #1F5DAE;
+  --suite-cadre-milieu: #0E3470;
+  --suite-cadre-bas: #06162F;
+  --suite-medaillon-clair: #7CC0FF;
+  --suite-medaillon-moyen: #3C8BEA;
+  --suite-medaillon-fonce: #1D5FC4;
+  --suite-medaillon-bord: #12408E;
+  --suite-embleme-clair: #A9D6FF;
+  --suite-embleme-moyen: #4C93F0;
+  --suite-embleme-fonce: #1F6FE0;
+  --suite-embleme-iris: #6C5CE0;
+  --suite-bouton-debut: #1F6FE0;
+  --suite-serie-1: #1F6FE0;
+  --suite-serie-2: #0E3470;
+  --suite-serie-3: #D9622B;
+  --suite-serie-4: #6C5CE0;
+  --suite-serie-5: #0F8A8A;
+  --suite-serie-6: #B07F00;
+  --suite-bouton-fin: #1FB6E8;
+  --suite-r-petit: 4px;
+  --suite-r-moyen: 8px;
+  --suite-r-grand: 12px;
+  --suite-r-tres-grand: 20px;
+  --suite-police-titre: "Segoe UI Variable Display", "Segoe UI", Roboto, system-ui, sans-serif;
+  --suite-police-texte: "Segoe UI Variable Text", "Segoe UI", Roboto, system-ui, sans-serif;
+  --suite-ombre: 0 1px 2px rgb(20 33 61 / .08), 0 0 1px rgb(20 33 61 / .12);
+  --suite-ombre-survol: 0 4px 10px rgb(20 33 61 / .10), 0 0 2px rgb(20 33 61 / .10);
+  --suite-ombre-forte: 0 12px 28px rgb(20 33 61 / .18), 0 0 2px rgb(20 33 61 / .12);
+  --suite-hauteur-barre: 60px;
+  /* Place totale prise en haut par la barre (avec le bord arrondi de la feuille et l'encoche du téléphone) :
+     les en-têtes collants et les barres latérales des applis s'arrêtent dessous. */
+  --suite-hauteur-totale: calc(60px + 14px + env(safe-area-inset-top));
+  --suite-courbe-entree: cubic-bezier(.1, .9, .2, 1);
+  --suite-courbe-sortie: cubic-bezier(.7, 0, 1, .5);
+}
+@media (prefers-color-scheme: dark) {
+  html[data-gabarit="pro"] {
+    --suite-marque: #4C93F0;
+    --suite-marque-survol: #6AA6F3;
+    --suite-marque-presse: #8DBAF6;
+    --suite-marque-doux: #12264A;
+    --suite-sur-marque: #06162F;
+    --suite-fond: #0B1A33;
+    --suite-surface: #12264A;
+    --suite-surface-2: #1A3460;
+    --suite-surface-3: #1E3A66;
+    --suite-texte: #FFFFFF;
+    --suite-texte-doux: #A9BBD8;
+    --suite-texte-tres-doux: #7F93B5;
+    --suite-trait: #1E3A66;
+    --suite-trait-fort: #2B4C80;
+    --suite-succes: #7DD6A2;
+    --suite-succes-doux: #0F3A2A;
+    --suite-alerte: #F2B266;
+    --suite-alerte-doux: #3D2C10;
+    --suite-danger: #FF9AA5;
+    --suite-danger-doux: #44161C;
+    --suite-barre-suite: #0A2552;
+    --suite-sur-barre-suite: #FFFFFF;
+    --suite-sur-barre-doux: #CFE1FB;
+    --suite-cadre-haut: #17488A;
+    --suite-cadre-milieu: #0A2552;
+    --suite-cadre-bas: #040F22;
+    --suite-medaillon-clair: #7CC0FF;
+    --suite-medaillon-moyen: #3C8BEA;
+    --suite-medaillon-fonce: #1D5FC4;
+    --suite-medaillon-bord: #12408E;
+    --suite-embleme-clair: #A9D6FF;
+    --suite-embleme-moyen: #4C93F0;
+    --suite-embleme-fonce: #1F6FE0;
+    --suite-embleme-iris: #6C5CE0;
+    --suite-bouton-debut: #1F6FE0;
+    --suite-serie-1: #4C93F0;
+    --suite-serie-2: #A9D6FF;
+    --suite-serie-3: #F08A5D;
+    --suite-serie-4: #A79BFF;
+    --suite-serie-5: #3CC8C8;
+    --suite-serie-6: #E0B84A;
+    --suite-bouton-fin: #1FB6E8;
+    --suite-ombre: none;
+    --suite-ombre-survol: 0 4px 10px rgb(0 0 0 / .35);
+    --suite-ombre-forte: 0 12px 28px rgb(0 0 0 / .45);
+  }
+}
+html[data-gabarit="pro"] body { background: var(--suite-fond); color: var(--suite-texte); font-family: var(--suite-police-texte); }
+
+/* Classes offertes aux applis pour leurs propres écrans (facultatives). */
+html[data-gabarit="pro"] .suite-carte { background: var(--suite-surface); border: 1px solid var(--suite-trait); border-radius: var(--suite-r-grand); box-shadow: var(--suite-ombre); }
+html[data-gabarit="pro"] .suite-bouton-principal { background: linear-gradient(90deg, var(--suite-bouton-debut), var(--suite-bouton-fin)); color: #fff; border: 0;
+  border-radius: var(--suite-r-grand); font-weight: 600; box-shadow: 0 8px 18px rgb(31 111 224 / .30); }
+html[data-gabarit="pro"] .suite-chiffre { font: 600 22px var(--suite-police-titre); color: var(--suite-marque-presse); font-variant-numeric: tabular-nums; }
+html[data-gabarit="pro"] .suite-badge { font-size: 11.5px; font-weight: 600; padding: 3px 9px; border-radius: 999px; white-space: nowrap; }
+html[data-gabarit="pro"] .suite-badge.ok { background: var(--suite-succes-doux); color: var(--suite-succes); }
+html[data-gabarit="pro"] .suite-badge.bientot { background: var(--suite-alerte-doux); color: var(--suite-alerte); }
+html[data-gabarit="pro"] .suite-badge.retard { background: var(--suite-danger-doux); color: var(--suite-danger); }
+
+/* Mouvement (planche 1) : entrée 180 ms, bascule 240 ms. La barre Y&S reste fixe : c'est le repère commun. */
+@keyframes suite-entree { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@keyframes suite-apparition { from { opacity: 0; } to { opacity: 1; } }
+html[data-gabarit="pro"] .suite-barre .suite-titre-appli, html[data-gabarit="pro"] .suite-barre .suite-medaillon { animation: suite-apparition 180ms var(--suite-courbe-entree); }
+html.suite-sortie body > :not(.suite-barre) { opacity: 0; transition: opacity 120ms var(--suite-courbe-sortie); }
+html.suite-transition, html.suite-transition body, html.suite-transition body * {
+  transition: background-color 240ms ease, color 240ms ease, border-color 240ms ease !important; }
+@media (prefers-reduced-motion: reduce) { html[data-gabarit="pro"] *, html.suite-transition * { animation: none !important; transition: none !important; } }
+
+/* Médaillon : verre bombé, reflet en haut à gauche, liseré clair, ombre portée douce (planche 2). */
+.suite-medaillon { position: relative; border-radius: 50%; display: grid; place-items: center; flex: none;
+  background: radial-gradient(circle at 30% 22%, var(--suite-medaillon-clair, #7CC0FF) 0%, var(--suite-medaillon-moyen, #3C8BEA) 34%, var(--suite-medaillon-fonce, #1D5FC4) 68%, var(--suite-medaillon-bord, #12408E) 100%);
+  box-shadow: 0 6px 14px rgb(4 18 48 / .35), inset 0 1.5px 2px rgb(255 255 255 / .55), inset 0 -4px 8px rgb(8 30 80 / .45); }
+.suite-medaillon::after { content: ""; position: absolute; inset: 3px; border-radius: 50%; border: 1px solid rgb(255 255 255 / .22); pointer-events: none; }
+.suite-medaillon svg { width: 64%; height: 64%; position: relative; z-index: 1; filter: drop-shadow(0 1px 1px rgb(6 22 47 / .35)); }
+/* Emblème Y&S : bleu, reflet, touche d'iris. */
+.suite-embleme { border-radius: 50%; display: grid; place-items: center; flex: none; color: #fff; font-family: var(--suite-police-titre, "Segoe UI"); font-weight: 700; letter-spacing: -1px;
+  background: radial-gradient(circle at 32% 26%, var(--suite-embleme-clair, #A9D6FF) 0%, var(--suite-embleme-moyen, #4C93F0) 38%, var(--suite-embleme-fonce, #1F6FE0) 62%, var(--suite-embleme-iris, #6C5CE0) 100%);
+  box-shadow: 0 4px 12px rgb(0 0 0 / .3), inset 0 1.5px 2px rgb(255 255 255 / .6), inset 0 -3px 6px rgb(10 37 82 / .45); }
+
+/* Barre de suite (Édition Entreprise seulement) : ⋮⋮⋮, médaillon et nom de l'appli, emblème Y&S (interrupteur).
+   Le bas de la barre dessine le haut arrondi de la « feuille » claire où se lisent les données. */
+.suite-barre { display: none; }
+html[data-gabarit="pro"] .suite-barre {
+  display: flex; align-items: center; gap: 10px; position: sticky; top: 0; z-index: 1000;
+  height: var(--suite-hauteur-barre); padding: env(safe-area-inset-top) 12px 14px 8px; box-sizing: content-box;
+  color: var(--suite-sur-barre-suite); font: 400 15px var(--suite-police-texte); user-select: none; -webkit-user-select: none;
+  background: linear-gradient(100deg, var(--suite-cadre-haut) 0%, var(--suite-cadre-milieu) 70%, var(--suite-cadre-bas) 140%);
+}
+html[data-gabarit="pro"] .suite-barre::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 15px;
+  background: var(--suite-fond); border-radius: var(--suite-r-tres-grand) var(--suite-r-tres-grand) 0 0; }
+.suite-gaufre { width: 44px; height: 44px; border: 0; border-radius: var(--suite-r-moyen); background: transparent; color: inherit; cursor: pointer; display: grid; place-items: center; flex: none; }
+.suite-gaufre:hover, .suite-gaufre:focus-visible { background: rgb(255 255 255 / .14); outline: none; }
+.suite-barre .suite-medaillon { width: 34px; height: 34px; }
+.suite-titre-appli { flex: 1; min-width: 0; line-height: 1.15; }
+.suite-titre-appli b { display: block; font: 600 17px var(--suite-police-titre); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.suite-titre-appli small { display: block; font-size: 11px; letter-spacing: .3px; color: var(--suite-sur-barre-doux); text-transform: uppercase; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.suite-barre .suite-embleme { width: 38px; height: 38px; font-size: 13px; border: 0; cursor: pointer; padding: 0; }
+.suite-barre .suite-embleme:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+
+/* Interrupteur en mode perso : l'appli pose <button data-suite-interrupteur aria-label="Édition Entreprise"></button> dans son
+   en-tête. Petit rond « Y&S » au trait, dans la couleur de l'appli (couleur du texte, ou --suite-couleur-appli si elle la donne). */
+[data-suite-interrupteur] { display: inline-grid; place-items: center; width: 38px; height: 38px; min-width: 38px; padding: 0; border-radius: 50%;
+  border: 1.7px solid var(--suite-couleur-appli, currentColor); color: var(--suite-couleur-appli, currentColor); background: transparent; cursor: pointer;
+  font: 700 12.5px "Segoe UI", Roboto, sans-serif; letter-spacing: -.5px; vertical-align: middle; }
+[data-suite-interrupteur]:empty::before { content: "Y&S"; }
+html[data-gabarit="pro"] [data-suite-interrupteur] { display: none; }
+
+/* Lanceur ⋮⋮⋮ (12/12/2026, demande de Yoann) : petit volet qui descend sous la grille, par-dessus la page en cours,
+   comme le menu des applis d'Office 365. Ce n'est plus un écran entier : on reste dans l'appli, on choisit, c'est tout.
+   Le fond derrière est à peine voilé ; un toucher dessus referme le volet. */
+.suite-lanceur { position: fixed; inset: 0; z-index: 1001; display: none; background: rgb(6 22 47 / .16); font-family: var(--suite-police-texte, "Segoe UI"); }
+.suite-lanceur.ouvert { display: block; }
+.suite-lanceur-contenu { position: absolute; top: calc(env(safe-area-inset-top) + 62px); left: 8px; width: min(336px, calc(100vw - 16px));
+  max-height: calc(100vh - env(safe-area-inset-top) - 80px); overflow: auto; padding: 12px 10px 10px;
+  background: var(--suite-surface, #fff); color: var(--suite-texte, #14213D); border: 1px solid var(--suite-trait, #DCE3EE);
+  border-radius: var(--suite-r-grand, 12px); box-shadow: var(--suite-ombre-forte); transform-origin: top left;
+  animation: suite-volet 180ms var(--suite-courbe-entree, ease-out); }
+@keyframes suite-volet { from { opacity: 0; transform: translateY(-6px) scale(.98); } }
+.suite-lanceur-entete { display: flex; align-items: center; gap: 10px; padding: 0 4px 10px; border-bottom: 1px solid var(--suite-trait, #DCE3EE); }
+.suite-lanceur-entete .suite-embleme { width: 30px; height: 30px; font-size: 10.5px; }
+.suite-lanceur-entete div { flex: 1; min-width: 0; }
+.suite-lanceur-entete b { display: block; font: 600 15px var(--suite-police-titre, "Segoe UI"); }
+.suite-lanceur-entete small { font-size: 11.5px; color: var(--suite-texte-doux, #4B5A75); }
+.suite-fermer { width: 36px; height: 36px; border: 0; border-radius: var(--suite-r-moyen, 8px); background: transparent; color: var(--suite-texte-doux, #4B5A75);
+  font-size: 20px; line-height: 1; cursor: pointer; flex: none; }
+.suite-fermer:hover, .suite-fermer:focus-visible { background: var(--suite-surface-2, #EEF4FD); outline: none; }
+.suite-grille { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; padding-top: 10px; }
+.suite-tuile { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 10px 2px 8px; border-radius: var(--suite-r-moyen, 8px);
+  color: inherit; text-decoration: none; text-align: center; font-size: 12.5px; font-weight: 500; line-height: 1.2; }
+.suite-tuile small { display: none; } /* rôle de l'appli : gardé pour les lecteurs d'écran via le titre, pas affiché */
+.suite-tuile .suite-medaillon { width: 46px; height: 46px; }
+.suite-tuile:hover, .suite-tuile:focus-visible { background: var(--suite-surface-2, #EEF4FD); outline: none; }
+.suite-tuile:active { transform: scale(.97); }
+.suite-tuile[aria-current="page"] { background: var(--suite-marque-doux, #EEF4FD); box-shadow: inset 0 0 0 1px var(--suite-trait-fort, #C3CEDF); }
+.suite-tuile.inactive { opacity: .4; pointer-events: none; }
+.suite-lien-apropos { display: block; width: 100%; margin-top: 8px; padding: 10px 6px 2px; border: 0; border-top: 1px solid var(--suite-trait, #DCE3EE);
+  background: none; color: var(--suite-marque, #1F6FE0); font: 600 13px var(--suite-police-texte, "Segoe UI"); text-align: left; cursor: pointer; }
+.suite-lien-apropos:hover, .suite-lien-apropos:focus-visible { text-decoration: underline; outline: none; }
+
+/* Fenêtre « À propos » : la fiche technique de l'appli, sobre, comme dans un logiciel d'entreprise (12/12/2026). */
+.suite-apropos { position: fixed; inset: 0; z-index: 1003; display: grid; place-items: center; padding: 16px;
+  background: rgb(6 22 47 / .40); font-family: var(--suite-police-texte, "Segoe UI"); animation: suite-apparition 180ms ease-out; }
+.suite-apropos-carte { width: min(440px, 100%); max-height: calc(100vh - 32px); overflow: auto; padding: 18px 18px 14px;
+  background: var(--suite-surface, #fff); color: var(--suite-texte, #14213D); border-radius: var(--suite-r-grand, 12px);
+  box-shadow: 0 24px 60px rgb(6 22 47 / .35); animation: suite-volet 180ms var(--suite-courbe-entree, ease-out); }
+.suite-apropos-entete { display: flex; align-items: center; gap: 12px; padding-bottom: 14px; border-bottom: 1px solid var(--suite-trait, #DCE3EE); }
+.suite-apropos-entete .suite-medaillon { width: 52px; height: 52px; }
+.suite-apropos-entete div { flex: 1; min-width: 0; }
+.suite-apropos-entete b { display: block; font: 600 19px var(--suite-police-titre, "Segoe UI"); }
+.suite-apropos-entete small { font-size: 12.5px; color: var(--suite-texte-doux, #4B5A75); }
+.suite-apropos dl { display: grid; grid-template-columns: max-content 1fr; gap: 0; margin: 6px 0 0; }
+.suite-apropos dt, .suite-apropos dd { margin: 0; padding: 10px 0; border-bottom: 1px solid var(--suite-trait, #DCE3EE); }
+.suite-apropos dt { padding-right: 16px; font-size: 11.5px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--suite-texte-doux, #4B5A75); }
+.suite-apropos dd { font-size: 14px; }
+.suite-apropos-pied { margin: 12px 0 0; font-size: 11.5px; color: var(--suite-texte-doux, #4B5A75); }
+
+/* Message bref (« Édition Entreprise » / « Édition personnelle ») : bleu nuit, petit emblème. */
+.suite-message { position: fixed; left: 50%; bottom: calc(env(safe-area-inset-bottom) + 104px); /* au-dessus des barres du bas */ transform: translate(-50%, 8px); z-index: 1002;
+  display: flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 12px; background: rgb(6 22 47 / .94); color: #fff;
+  font: 600 14px "Segoe UI", Roboto, sans-serif; white-space: nowrap; box-shadow: 0 10px 22px rgb(0 0 0 / .3);
+  opacity: 0; transition: opacity .2s, transform .2s; pointer-events: none; }
+.suite-message.visible { opacity: 1; transform: translate(-50%, 0); }
+.suite-message .suite-embleme { width: 22px; height: 22px; font-size: 8px; letter-spacing: -.5px; }

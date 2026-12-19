@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1345 1400" fill="none" stroke="#8fb4d8" stroke-linecap="square">
+<!-- 05/12/2026 : plan FICTIF (pièces imaginaires) en filigrane ; le vrai plan de la maison ne va jamais en ligne. -->
+<g stroke-width="22"><rect x="120" y="260" width="1100" height="900"/></g>
+<g stroke-width="12"><path d="M560 260V700M120 700H860M860 260V1160M560 900V1160M860 520H1220M120 950H560"/></g>
+<g stroke-width="3" stroke-dasharray="10 8"><path d="M120 180H1220M80 260V1160M120 1240H1220"/></g>
+<g stroke-width="5"><path d="M300 700a90 90 0 0 1 90-90M700 700a90 90 0 0 0-90-90M1000 520a80 80 0 0 1 80 80"/></g>
+<g stroke-width="4"><path d="M640 1000h160M640 1040h160M640 1080h160M640 1120h160"/><circle cx="1040" cy="1000" r="40"/></g>
+</svg>
